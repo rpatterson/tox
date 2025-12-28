@@ -1,3 +1,7 @@
+# Common backup files suffix:
+*~
+
+# Build artifacts:
 /.*_cache
 /build
 /dist
